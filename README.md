@@ -4,7 +4,7 @@ Single-file import of the D&D Wiki 5e homebrew conversion.
 
 ## 5eTools import link
 
-Use this URL in **5eTools ? Manage Homebrew ? Install from URL**:
+Use this URL in **5eTools ? Manage Homebrew ? Load from URL**:
 
 ```
 https://media.githubusercontent.com/media/FrozenSunlite/dandwiki-5e/main/dandwiki-5e.json
@@ -12,9 +12,9 @@ https://media.githubusercontent.com/media/FrozenSunlite/dandwiki-5e/main/dandwik
 
 The file is stored with Git LFS. The link above serves the actual JSON with CORS enabled; the normal `raw.githubusercontent.com` URL would only return the LFS pointer.
 
-## Contents
+The JSON is stored compactly and omits per-entry `wikiPage`, `wikiUrl`, `categories`, the legacy monster `description`, and class `quickBuild` fields. Those fields are not required by 5eTools and removing them keeps the file below 5eTools' 133 MB homebrew storage limit while preserving the actual content.
 
-The JSON contains these 5eTools-shaped keys:
+## Contents
 
 `_meta`, `spell`, `variantrule`, `class`, `monster`, `race`, `optionalfeature`, `subclass`, `background`, `item`, `feat`, `deity`, `trap`, `hazard`, `disease`, `reward`, `book`, `adventure`, `encounter`, `classFeature`, `subclassFeature`.
 
