@@ -7,10 +7,18 @@ Single-file import of the D&D Wiki 5e homebrew conversion.
 Use this URL in **5eTools ? Manage Homebrew ? Load from URL**:
 
 ```
+https://media.githubusercontent.com/media/FrozenSunlite/dandwiki-5e/3ac4c20/dandwiki-5e.json
+```
+
+That is the pinned link for the current archive commit. The latest branch URL is:
+
+```
 https://media.githubusercontent.com/media/FrozenSunlite/dandwiki-5e/main/dandwiki-5e.json
 ```
 
-The file is stored with Git LFS. The link above serves the actual JSON with CORS enabled; the normal `raw.githubusercontent.com` URL would only return the LFS pointer.
+The branch URL can lag behind GitHub's CDN cache for a few minutes after an update.
+
+The file is stored with Git LFS. The `media.githubusercontent.com` link serves the actual JSON with CORS enabled; the normal `raw.githubusercontent.com` URL would only return the LFS pointer.
 
 The JSON is stored compactly and omits per-entry `wikiPage`, `wikiUrl`, `categories`, the legacy monster `description`, and class `quickBuild` fields. Those fields are not required by 5eTools and removing them keeps the file below 5eTools' 133 MB homebrew storage limit while preserving the actual content.
 
